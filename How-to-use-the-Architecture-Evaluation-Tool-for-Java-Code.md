@@ -9,8 +9,10 @@ To better understand how to use the AET, we describe its use with a simple appli
 * GECO installed https://build.se.informatik.uni-kiel.de/eus/geco/snapshot/
 * ELK installed http://download.eclipse.org/elk/updates/releases/0.3.0/
 * Kieler installed http://rtsys.informatik.uni-kiel.de/~kieler/updatesite/
+  * Kieler KGraph Editing and Visualization 
   * Kieler Lightweight Diagrams Runtime
-  * Generic Diagram Views
+  * Kieler Lightweight Generic Diagram Views
+  * Maybe additi
 * AET plugins installed
   * Version of AET from our repository https://build.se.informatik.uni-kiel.de/eus/se/snapshot/
   * Compiled the plugin yourself, clone the repo with https://github.com/rju/architecture-evaluation-tool.git
